@@ -1,0 +1,1 @@
+Automated extraction script instructions: Access the chart, parse the interactive elements, extract the exact revenue corresponding to the date codes, and output the required JSON format containing the assignment ID and date-to-integer mappings.
